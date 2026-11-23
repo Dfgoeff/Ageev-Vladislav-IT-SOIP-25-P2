@@ -1,0 +1,8 @@
+C:\Users\AgeevVD\source\repos\SwapWithoutRef\SwapWithoutRef\bin\Debug\SwapWithoutRef.exe.config
+C:\Users\AgeevVD\source\repos\SwapWithoutRef\SwapWithoutRef\bin\Debug\SwapWithoutRef.exe
+C:\Users\AgeevVD\source\repos\SwapWithoutRef\SwapWithoutRef\bin\Debug\SwapWithoutRef.pdb
+C:\Users\AgeevVD\source\repos\SwapWithoutRef\SwapWithoutRef\obj\Debug\SwapWithoutRef.csproj.AssemblyReference.cache
+C:\Users\AgeevVD\source\repos\SwapWithoutRef\SwapWithoutRef\obj\Debug\SwapWithoutRef.csproj.CoreCompileInputs.cache
+C:\Users\AgeevVD\source\repos\SwapWithoutRef\SwapWithoutRef\obj\Debug\SwapWithoutRef.exe
+C:\Users\AgeevVD\source\repos\SwapWithoutRef\SwapWithoutRef\obj\Debug\SwapWithoutRef.pdb
+C:\Users\AgeevVD\source\repos\SwapWithoutRef\SwapWithoutRef\obj\Debug\SwapWithoutRef.exe.config
