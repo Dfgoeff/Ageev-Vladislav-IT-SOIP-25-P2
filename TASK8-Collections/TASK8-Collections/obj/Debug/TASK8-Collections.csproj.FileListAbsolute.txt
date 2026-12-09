@@ -1,0 +1,7 @@
+C:\Users\Windows\source\repos\TASK8-Collections\TASK8-Collections\bin\Debug\TASK8-Collections.exe.config
+C:\Users\Windows\source\repos\TASK8-Collections\TASK8-Collections\bin\Debug\TASK8-Collections.exe
+C:\Users\Windows\source\repos\TASK8-Collections\TASK8-Collections\bin\Debug\TASK8-Collections.pdb
+C:\Users\Windows\source\repos\TASK8-Collections\TASK8-Collections\obj\Debug\TASK8-Collections.csproj.AssemblyReference.cache
+C:\Users\Windows\source\repos\TASK8-Collections\TASK8-Collections\obj\Debug\TASK8-Collections.csproj.CoreCompileInputs.cache
+C:\Users\Windows\source\repos\TASK8-Collections\TASK8-Collections\obj\Debug\TASK8-Collections.exe
+C:\Users\Windows\source\repos\TASK8-Collections\TASK8-Collections\obj\Debug\TASK8-Collections.pdb
