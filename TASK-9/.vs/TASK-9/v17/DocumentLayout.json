@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AgeevVD\\source\\repos\\TASK-9\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0998D9ED-F58C-48BB-A5BD-D25716686874}|TASK-9\\TASK-9.csproj|c:\\users\\ageevvd\\source\\repos\\task-9\\task-9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0998D9ED-F58C-48BB-A5BD-D25716686874}|TASK-9\\TASK-9.csproj|solutionrelative:task-9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0998D9ED-F58C-48BB-A5BD-D25716686874}|TASK-9\\TASK-9.csproj|c:\\users\\ageevvd\\source\\repos\\task-9\\task-9\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0998D9ED-F58C-48BB-A5BD-D25716686874}|TASK-9\\TASK-9.csproj|solutionrelative:task-9\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0998D9ED-F58C-48BB-A5BD-D25716686874}|TASK-9\\TASK-9.csproj|c:\\users\\ageevvd\\source\\repos\\task-9\\task-9\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0998D9ED-F58C-48BB-A5BD-D25716686874}|TASK-9\\TASK-9.csproj|solutionrelative:task-9\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\AgeevVD\\source\\repos\\TASK-9\\TASK-9\\Order.cs",
+              "RelativeDocumentMoniker": "TASK-9\\Order.cs",
+              "ToolTip": "C:\\Users\\AgeevVD\\source\\repos\\TASK-9\\TASK-9\\Order.cs",
+              "RelativeToolTip": "TASK-9\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:27:49.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\AgeevVD\\source\\repos\\TASK-9\\TASK-9\\Product.cs",
+              "RelativeDocumentMoniker": "TASK-9\\Product.cs",
+              "ToolTip": "C:\\Users\\AgeevVD\\source\\repos\\TASK-9\\TASK-9\\Product.cs",
+              "RelativeToolTip": "TASK-9\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:23:19.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AgeevVD\\source\\repos\\TASK-9\\TASK-9\\Program.cs",
+              "RelativeDocumentMoniker": "TASK-9\\Program.cs",
+              "ToolTip": "C:\\Users\\AgeevVD\\source\\repos\\TASK-9\\TASK-9\\Program.cs",
+              "RelativeToolTip": "TASK-9\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T05:18:54.496Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
